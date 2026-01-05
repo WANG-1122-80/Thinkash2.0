@@ -1,0 +1,14 @@
+{
+  "total_instruction_examples": 57,
+  "total_conversation_examples": 46,
+  "instruction_split": {
+    "train": 45,
+    "valid": 5,
+    "test": 7
+  },
+  "conversation_split": {
+    "train": 36,
+    "valid": 4,
+    "test": 6
+  }
+}

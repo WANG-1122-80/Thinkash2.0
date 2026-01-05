@@ -1,0 +1,25 @@
+2026-01-05 13:45:58,079 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 13:45:58,079 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:03:49,396 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:03:49,396 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:14:49,152 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:14:49,153 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:16:36,826 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:16:36,826 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:18:38,934 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:18:38,934 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:23:00,258 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:23:00,258 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:24:00,823 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:24:00,824 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:25:17,581 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:25:17,582 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:29:39,758 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:29:39,758 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:33:48,627 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:33:48,628 - __main__ - INFO - 请运行: pip install -r requirements.txt
+2026-01-05 14:37:46,852 - __main__ - INFO - PyTorch鐗堟湰: 2.8.0+cpu
+2026-01-05 14:37:46,852 - __main__ - INFO - Transformers鐗堟湰: 4.57.3
+2026-01-05 14:37:46,852 - __main__ - INFO - CUDA鍙敤: False
+2026-01-05 14:37:46,852 - __main__ - WARNING - 鏈娴嬪埌GPU锛岃缁冨彲鑳戒細闈炲父鎱紒
+2026-01-05 14:37:46,852 - __main__ - WARNING - 寤鸿浣跨敤甯PU鐨勬満鍣ㄦ垨Google Colab

@@ -1,0 +1,19 @@
+{
+  "total_files": 58,
+  "by_category": {
+    "case_studies": {
+      "count": 46,
+      "total_chars": 379564
+    },
+    "qa_database": {
+      "count": 1,
+      "total_chars": 1096864
+    },
+    "scenarios": {
+      "count": 11,
+      "total_chars": 462436
+    }
+  },
+  "total_chars": 1938864,
+  "avg_chars_per_file": 33428
+}

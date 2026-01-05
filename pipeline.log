@@ -1,0 +1,230 @@
+2026-01-05 14:22:40,295 - INFO - ============================================================
+2026-01-05 14:22:40,297 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:22:40,297 - INFO - ============================================================
+2026-01-05 14:22:40,297 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:22:40,297 - INFO - 训练轮数: 3
+2026-01-05 14:22:40,297 - INFO - 批次大小: 2
+2026-01-05 14:22:40,297 - INFO - 学习率: 0.0002
+2026-01-05 14:22:40,297 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:22:40,297 - INFO - ============================================================
+2026-01-05 14:22:40,297 - INFO - 开始: 数据提取
+2026-01-05 14:22:40,297 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:22:45,541 - INFO - 完成: 数据提取
+2026-01-05 14:22:45,541 - INFO - 开始: 数据预处理
+2026-01-05 14:22:45,541 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\preprocess_data.py --input_file data/raw/extracted_data.json --output_dir data/processed
+2026-01-05 14:22:46,663 - INFO - 完成: 数据预处理
+2026-01-05 14:22:46,664 - INFO - 开始: 训练数据准备
+2026-01-05 14:22:46,664 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\prepare_training_data.py --processed_dir data/processed --output_dir data/processed
+2026-01-05 14:22:47,626 - INFO - 完成: 训练数据准备
+2026-01-05 14:22:47,626 - INFO - 开始: 模型训练
+2026-01-05 14:22:47,626 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\train_model.py --model_name Qwen/Qwen2.5-1.5B-Instruct --train_file data/processed/chat_train.jsonl --val_file data/processed/chat_valid.jsonl --output_dir ./models/psych_counselor --epochs 3 --batch_size 2 --learning_rate 0.0002 --lora
+2026-01-05 14:23:01,164 - ERROR - 失败: 模型训练
+2026-01-05 14:23:01,164 - ERROR - 错误输出:
+2026-01-05 14:23:00,258 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:23:00,258 - __main__ - INFO - 请运行: pip install -r requirements.txt
+
+2026-01-05 14:23:01,164 - ERROR - 模型训练失败
+2026-01-05 14:23:36,539 - INFO - ============================================================
+2026-01-05 14:23:36,539 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:23:36,541 - INFO - ============================================================
+2026-01-05 14:23:36,541 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:23:36,541 - INFO - 训练轮数: 3
+2026-01-05 14:23:36,541 - INFO - 批次大小: 2
+2026-01-05 14:23:36,541 - INFO - 学习率: 0.0002
+2026-01-05 14:23:36,541 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:23:36,542 - INFO - ============================================================
+2026-01-05 14:23:36,542 - INFO - 开始: 数据提取
+2026-01-05 14:23:36,543 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:23:43,130 - INFO - 完成: 数据提取
+2026-01-05 14:23:43,130 - INFO - 开始: 数据预处理
+2026-01-05 14:23:43,130 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\preprocess_data.py --input_file data/raw/extracted_data.json --output_dir data/processed
+2026-01-05 14:23:44,980 - INFO - 完成: 数据预处理
+2026-01-05 14:23:44,982 - INFO - 开始: 训练数据准备
+2026-01-05 14:23:44,982 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\prepare_training_data.py --processed_dir data/processed --output_dir data/processed
+2026-01-05 14:23:46,442 - INFO - 完成: 训练数据准备
+2026-01-05 14:23:46,442 - INFO - 开始: 模型训练
+2026-01-05 14:23:46,442 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\train_model.py --model_name Qwen/Qwen2.5-1.5B-Instruct --train_file data/processed/chat_train.jsonl --val_file data/processed/chat_valid.jsonl --output_dir ./models/psych_counselor --epochs 3 --batch_size 2 --learning_rate 0.0002 --lora
+2026-01-05 14:24:01,920 - ERROR - 失败: 模型训练
+2026-01-05 14:24:01,921 - ERROR - 错误输出:
+2026-01-05 14:24:00,823 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:24:00,824 - __main__ - INFO - 请运行: pip install -r requirements.txt
+
+2026-01-05 14:24:01,922 - ERROR - 模型训练失败
+2026-01-05 14:24:52,326 - INFO - ============================================================
+2026-01-05 14:24:52,327 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:24:52,327 - INFO - ============================================================
+2026-01-05 14:24:52,327 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:24:52,327 - INFO - 训练轮数: 3
+2026-01-05 14:24:52,327 - INFO - 批次大小: 2
+2026-01-05 14:24:52,327 - INFO - 学习率: 0.0002
+2026-01-05 14:24:52,327 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:24:52,327 - INFO - ============================================================
+2026-01-05 14:24:52,327 - INFO - 开始: 数据提取
+2026-01-05 14:24:52,328 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:24:57,339 - INFO - 完成: 数据提取
+2026-01-05 14:24:57,339 - INFO - 开始: 数据预处理
+2026-01-05 14:24:57,341 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\preprocess_data.py --input_file data/raw/extracted_data.json --output_dir data/processed
+2026-01-05 14:24:58,738 - INFO - 完成: 数据预处理
+2026-01-05 14:24:58,739 - INFO - 开始: 训练数据准备
+2026-01-05 14:24:58,740 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\prepare_training_data.py --processed_dir data/processed --output_dir data/processed
+2026-01-05 14:25:00,527 - INFO - 完成: 训练数据准备
+2026-01-05 14:25:00,527 - INFO - 开始: 模型训练
+2026-01-05 14:25:00,527 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\train_model.py --model_name Qwen/Qwen2.5-1.5B-Instruct --train_file data/processed/chat_train.jsonl --val_file data/processed/chat_valid.jsonl --output_dir ./models/psych_counselor --epochs 3 --batch_size 2 --learning_rate 0.0002 --lora
+2026-01-05 14:25:18,754 - ERROR - 失败: 模型训练
+2026-01-05 14:25:18,754 - ERROR - 错误输出:
+2026-01-05 14:25:17,581 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:25:17,582 - __main__ - INFO - 请运行: pip install -r requirements.txt
+
+2026-01-05 14:25:18,754 - ERROR - 模型训练失败
+2026-01-05 14:29:16,673 - INFO - ============================================================
+2026-01-05 14:29:16,673 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:29:16,673 - INFO - ============================================================
+2026-01-05 14:29:16,673 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:29:16,674 - INFO - 训练轮数: 3
+2026-01-05 14:29:16,674 - INFO - 批次大小: 2
+2026-01-05 14:29:16,674 - INFO - 学习率: 0.0002
+2026-01-05 14:29:16,674 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:29:16,674 - INFO - ============================================================
+2026-01-05 14:29:16,675 - INFO - 开始: 数据提取
+2026-01-05 14:29:16,675 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:29:22,575 - INFO - 完成: 数据提取
+2026-01-05 14:29:22,575 - INFO - 开始: 数据预处理
+2026-01-05 14:29:22,575 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\preprocess_data.py --input_file data/raw/extracted_data.json --output_dir data/processed
+2026-01-05 14:29:24,033 - INFO - 完成: 数据预处理
+2026-01-05 14:29:24,033 - INFO - 开始: 训练数据准备
+2026-01-05 14:29:24,033 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\prepare_training_data.py --processed_dir data/processed --output_dir data/processed
+2026-01-05 14:29:25,194 - INFO - 完成: 训练数据准备
+2026-01-05 14:29:25,194 - INFO - 开始: 模型训练
+2026-01-05 14:29:25,194 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\train_model.py --model_name Qwen/Qwen2.5-1.5B-Instruct --train_file data/processed/chat_train.jsonl --val_file data/processed/chat_valid.jsonl --output_dir ./models/psych_counselor --epochs 3 --batch_size 2 --learning_rate 0.0002 --lora
+2026-01-05 14:29:40,626 - ERROR - 失败: 模型训练
+2026-01-05 14:29:40,626 - ERROR - 错误输出:
+2026-01-05 14:29:39,758 - __main__ - ERROR - 缺少依赖包: ['scikit-learn']
+2026-01-05 14:29:39,758 - __main__ - INFO - 请运行: pip install -r requirements.txt
+
+2026-01-05 14:29:40,627 - ERROR - 模型训练失败
+2026-01-05 14:30:32,567 - INFO - ============================================================
+2026-01-05 14:30:32,567 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:30:32,567 - INFO - ============================================================
+2026-01-05 14:30:32,567 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:30:32,567 - INFO - 训练轮数: 3
+2026-01-05 14:30:32,568 - INFO - 批次大小: 2
+2026-01-05 14:30:32,568 - INFO - 学习率: 0.0002
+2026-01-05 14:30:32,568 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:30:32,568 - INFO - ============================================================
+2026-01-05 14:30:32,569 - INFO - 开始: 数据提取
+2026-01-05 14:30:32,569 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:30:37,344 - ERROR - 失败: 数据提取
+2026-01-05 14:30:37,344 - ERROR - 错误输出:
+None
+2026-01-05 14:30:37,344 - ERROR - 数据提取失败，停止管道
+2026-01-05 14:33:29,397 - INFO - ============================================================
+2026-01-05 14:33:29,398 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:33:29,398 - INFO - ============================================================
+2026-01-05 14:33:29,398 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:33:29,398 - INFO - 训练轮数: 3
+2026-01-05 14:33:29,398 - INFO - 批次大小: 2
+2026-01-05 14:33:29,398 - INFO - 学习率: 0.0002
+2026-01-05 14:33:29,398 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:33:29,398 - INFO - ============================================================
+2026-01-05 14:33:29,398 - INFO - 开始: 数据提取
+2026-01-05 14:33:29,399 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:33:34,252 - INFO - 完成: 数据提取
+2026-01-05 14:33:34,254 - INFO - 开始: 数据预处理
+2026-01-05 14:33:34,254 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\preprocess_data.py --input_file data/raw/extracted_data.json --output_dir data/processed
+2026-01-05 14:33:35,328 - INFO - 完成: 数据预处理
+2026-01-05 14:33:35,328 - INFO - 开始: 训练数据准备
+2026-01-05 14:33:35,328 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\prepare_training_data.py --processed_dir data/processed --output_dir data/processed
+2026-01-05 14:33:36,257 - INFO - 完成: 训练数据准备
+2026-01-05 14:33:36,258 - INFO - 开始: 模型训练
+2026-01-05 14:33:36,258 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\train_model.py --model_name Qwen/Qwen2.5-1.5B-Instruct --train_file data/processed/chat_train.jsonl --val_file data/processed/chat_valid.jsonl --output_dir ./models/psych_counselor --epochs 3 --batch_size 2 --learning_rate 0.0002 --lora
+2026-01-05 14:33:49,457 - ERROR - 失败: 模型训练
+2026-01-05 14:33:49,457 - ERROR - 错误输出:
+2026-01-05 14:33:48,627 - __main__ - ERROR - 缂哄皯渚濊禆鍖: ['scikit-learn']
+2026-01-05 14:33:48,628 - __main__ - INFO - 璇疯繍琛: pip install -r requirements.txt
+
+2026-01-05 14:33:49,457 - ERROR - 模型训练失败
+2026-01-05 14:35:09,268 - INFO - ============================================================
+2026-01-05 14:35:09,269 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:35:09,269 - INFO - ============================================================
+2026-01-05 14:35:09,269 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:35:09,269 - INFO - 训练轮数: 3
+2026-01-05 14:35:09,269 - INFO - 批次大小: 2
+2026-01-05 14:35:09,269 - INFO - 学习率: 0.0002
+2026-01-05 14:35:09,269 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:35:09,269 - INFO - ============================================================
+2026-01-05 14:35:09,270 - INFO - 开始: 数据提取
+2026-01-05 14:35:09,270 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:35:14,508 - INFO - 完成: 数据提取
+2026-01-05 14:35:14,508 - INFO - 开始: 数据预处理
+2026-01-05 14:35:14,508 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\preprocess_data.py --input_file data/raw/extracted_data.json --output_dir data/processed
+2026-01-05 14:35:15,594 - INFO - 完成: 数据预处理
+2026-01-05 14:35:15,594 - INFO - 开始: 训练数据准备
+2026-01-05 14:35:15,594 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\prepare_training_data.py --processed_dir data/processed --output_dir data/processed
+2026-01-05 14:35:16,557 - INFO - 完成: 训练数据准备
+2026-01-05 14:35:16,557 - INFO - 开始: 模型训练
+2026-01-05 14:35:16,557 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\train_model.py --model_name Qwen/Qwen2.5-1.5B-Instruct --train_file data/processed/chat_train.jsonl --val_file data/processed/chat_valid.jsonl --output_dir ./models/psych_counselor --epochs 3 --batch_size 2 --learning_rate 0.0002 --lora
+2026-01-05 14:35:17,408 - ERROR - 失败: 模型训练
+2026-01-05 14:35:17,408 - ERROR - 错误输出:
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\tokenize.py", line 330, in find_cookie
+    line_string = line.decode('utf-8')
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd0 in position 25: invalid continuation byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\PythonProject\Thinkash\scripts\train_model.py", line 175, in <module>
+    main()
+  File "E:\PythonProject\Thinkash\scripts\train_model.py", line 72, in main
+    if not check_dependencies():
+  File "E:\PythonProject\Thinkash\scripts\train_model.py", line 58, in check_dependencies
+    __import__(module_name)
+  File "E:\PythonProject\Thinkash\.venv\lib\site-packages\torch\__init__.py", line 2088, in <module>
+    _C._initExtension(_manager_path())
+  File "E:\PythonProject\Thinkash\.venv\lib\site-packages\torch\cuda\__init__.py", line 356, in <module>
+    _lazy_call(_check_capability)
+  File "E:\PythonProject\Thinkash\.venv\lib\site-packages\torch\cuda\__init__.py", line 353, in _lazy_call
+    _queued_calls.append((callable, traceback.format_stack()))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\traceback.py", line 197, in format_stack
+    return format_list(extract_stack(f, limit=limit))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\traceback.py", line 211, in extract_stack
+    stack = StackSummary.extract(walk_stack(f), limit=limit)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\traceback.py", line 366, in extract
+    f.line
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\traceback.py", line 288, in line
+    self._line = linecache.getline(self.filename, self.lineno).strip()
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\linecache.py", line 30, in getline
+    lines = getlines(filename, module_globals)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\linecache.py", line 46, in getlines
+    return updatecache(filename, module_globals)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\linecache.py", line 136, in updatecache
+    with tokenize.open(fullname) as fp:
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\tokenize.py", line 394, in open
+    encoding, lines = detect_encoding(buffer.readline)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\tokenize.py", line 381, in detect_encoding
+    encoding = find_cookie(second)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python39\lib\tokenize.py", line 335, in find_cookie
+    raise SyntaxError(msg)
+SyntaxError: invalid or missing encoding declaration for 'E:\\PythonProject\\Thinkash\\scripts\\train_model.py'
+
+2026-01-05 14:35:17,408 - ERROR - 模型训练失败
+2026-01-05 14:37:22,423 - INFO - ============================================================
+2026-01-05 14:37:22,423 - INFO - 青少年心理辅导模型训练管道
+2026-01-05 14:37:22,423 - INFO - ============================================================
+2026-01-05 14:37:22,423 - INFO - 模型: Qwen/Qwen2.5-1.5B-Instruct
+2026-01-05 14:37:22,423 - INFO - 训练轮数: 3
+2026-01-05 14:37:22,423 - INFO - 批次大小: 2
+2026-01-05 14:37:22,423 - INFO - 学习率: 0.0002
+2026-01-05 14:37:22,423 - INFO - 输出目录: ./models/psych_counselor
+2026-01-05 14:37:22,423 - INFO - ============================================================
+2026-01-05 14:37:22,424 - INFO - 开始: 数据提取
+2026-01-05 14:37:22,424 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\extract_data.py --input_dir data/raw --output_file data/raw/extracted_data.json
+2026-01-05 14:37:30,349 - INFO - 完成: 数据提取
+2026-01-05 14:37:30,349 - INFO - 开始: 数据预处理
+2026-01-05 14:37:30,349 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\preprocess_data.py --input_file data/raw/extracted_data.json --output_dir data/processed
+2026-01-05 14:37:32,161 - INFO - 完成: 数据预处理
+2026-01-05 14:37:32,162 - INFO - 开始: 训练数据准备
+2026-01-05 14:37:32,162 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\prepare_training_data.py --processed_dir data/processed --output_dir data/processed
+2026-01-05 14:37:33,562 - INFO - 完成: 训练数据准备
+2026-01-05 14:37:33,564 - INFO - 开始: 模型训练
+2026-01-05 14:37:33,565 - INFO - 命令: E:\PythonProject\Thinkash\.venv\Scripts\python.exe E:\PythonProject\Thinkash\scripts\train_model.py --model_name Qwen/Qwen2.5-1.5B-Instruct --train_file data/processed/chat_train.jsonl --val_file data/processed/chat_valid.jsonl --output_dir ./models/psych_counselor --epochs 3 --batch_size 2 --learning_rate 0.0002 --lora

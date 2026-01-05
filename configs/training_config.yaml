@@ -1,0 +1,42 @@
+# 训练配置
+model:
+  name_or_path: "Qwen/Qwen2.5-1.5B-Instruct"
+  max_length: 2048
+  use_lora: true
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.1
+    target_modules: ["q_proj", "v_proj", "k_proj", "o_proj"]
+
+data:
+  train_file: "data/processed/chat_train.jsonl"
+  validation_file: "data/processed/chat_valid.jsonl"
+  test_file: "data/processed/chat_test.jsonl"
+  max_train_samples: null
+  max_eval_samples: 100
+
+training:
+  output_dir: "./models/psych_counselor_v1"
+  num_train_epochs: 3
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  learning_rate: 2e-4
+  warmup_steps: 100
+  logging_steps: 10
+  eval_steps: 100
+  save_steps: 200
+  save_total_limit: 3
+  fp16: true
+  bf16: false
+  gradient_checkpointing: true
+  load_best_model_at_end: true
+  metric_for_best_model: "eval_loss"
+  greater_is_better: false
+  seed: 42
+
+wandb:
+  project: "psychological-counselor"
+  run_name: "psych-counselor-v1"
+  enabled: true
